@@ -1,0 +1,52 @@
+{
+  "swapType": "aggregator",
+  "inAmount": "50000000",
+  "outAmount": "278838964",
+  "otherAmountThreshold": "278838964",
+  "swapMode": "ExactIn",
+  "slippageBps": 0,
+  "priceImpactPct": "-0.0019482034642671884",
+  "routePlan": [
+    {
+      "percent": 100,
+      "bps": 10000,
+      "usdValue": 49.97472896768463,
+      "swapInfo": {
+        "ammKey": "3p9Mpy5twZcbvHB6Qsuu7tLvfoqzZjdXjBMtcG6S8Xhu",
+        "label": "Meteora DLMM",
+        "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "outputMint": "BRSxQRUaGswjLs7ewcH7uXj3r7SgmfKSSLLXyCKHZtUo",
+        "inAmount": "50000000",
+        "outAmount": "279118082"
+      }
+    }
+  ],
+  "feeMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "feeBps": 10,
+  "platformFee": {
+    "feeBps": 10,
+    "feeMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+  },
+  "signatureFeeLamports": 0,
+  "signatureFeePayer": null,
+  "prioritizationFeeLamports": 0,
+  "prioritizationFeePayer": null,
+  "rentFeeLamports": 0,
+  "rentFeePayer": null,
+  "transaction": null,
+  "gasless": false,
+  "jitOptimized": false,
+  "taker": null,
+  "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "outputMint": "BRSxQRUaGswjLs7ewcH7uXj3r7SgmfKSSLLXyCKHZtUo",
+  "router": "metis",
+  "guaranteedPrice": false,
+  "requestId": "01a236ce-f3b7-73dc-9a40-3cd516c4afac",
+  "inUsdValue": 49.97472896768463,
+  "outUsdValue": 49.87736802758397,
+  "swapUsdValue": 49.97472896768463,
+  "priceImpact": -0.19482034642671883,
+  "mode": "ultra",
+  "totalTime": 98,
+  "_transactionNote": "Unsigned transaction omitted from the fixture. Quote fields are unchanged."
+}

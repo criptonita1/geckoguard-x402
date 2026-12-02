@@ -1,0 +1,16 @@
+{
+  "recordedOn": "2026-12-02",
+  "note": "Raw responses captured from public CoinGecko, GeckoTerminal, and Jupiter Swap API v2. Numeric fields in fixtures/raw are those responses. They are a fallback when a live call fails, and the UI labels them as fixtures.",
+  "calls": [
+    "GET https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_last_updated_at=true",
+    "GET https://api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=BRSxQRUaGswjLs7ewcH7uXj3r7SgmfKSSLLXyCKHZtUo&vs_currencies=usd&include_last_updated_at=true",
+    "GET https://api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=9QdxtSg9wd3HFMmyvaxM2t1jJ7bEW7tVxnPVhnhBpump&vs_currencies=usd&include_last_updated_at=true",
+    "GET https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/BRSxQRUaGswjLs7ewcH7uXj3r7SgmfKSSLLXyCKHZtUo,So11111111111111111111111111111111111111112",
+    "GET https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/9QdxtSg9wd3HFMmyvaxM2t1jJ7bEW7tVxnPVhnhBpump",
+    "GET https://api.geckoterminal.com/api/v2/networks/solana/tokens/BRSxQRUaGswjLs7ewcH7uXj3r7SgmfKSSLLXyCKHZtUo/pools",
+    "GET https://api.geckoterminal.com/api/v2/networks/solana/tokens/BRSxQRUaGswjLs7ewcH7uXj3r7SgmfKSSLLXyCKHZtUo/info",
+    "GET https://api.geckoterminal.com/api/v2/networks/solana/pools/BXTtAHyv5rtbEswv63jRYpYELfn29eQaACv3K3r1A3Jh",
+    "GET https://api.geckoterminal.com/api/v2/networks/solana/tokens/9QdxtSg9wd3HFMmyvaxM2t1jJ7bEW7tVxnPVhnhBpump/info",
+    "GET https://api.jup.ag/swap/v2/order for 50000000 USDC into BRS, WEIRDCAT, and SOL"
+  ]
+}

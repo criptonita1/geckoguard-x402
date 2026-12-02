@@ -1,0 +1,65 @@
+{
+  "swapType": "aggregator",
+  "inAmount": "50000000",
+  "outAmount": "580441054751167",
+  "otherAmountThreshold": "580441054751167",
+  "swapMode": "ExactIn",
+  "slippageBps": 0,
+  "priceImpactPct": "-0.44718523241132824",
+  "routePlan": [
+    {
+      "percent": 100,
+      "bps": 10000,
+      "usdValue": 49.9743259567323,
+      "swapInfo": {
+        "ammKey": "14tzZ3gQUPbDFvb7RvWKsWADFGj7tVg3x356wzNguy2",
+        "label": "Phoenix",
+        "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "inAmount": "50000000",
+        "outAmount": "690560000"
+      }
+    },
+    {
+      "percent": 100,
+      "bps": 10000,
+      "usdValue": 49.9743259567323,
+      "swapInfo": {
+        "ammKey": "BXTtAHyv5rtbEswv63jRYpYELfn29eQaACv3K3r1A3Jh",
+        "label": "Pump.fun",
+        "inputMint": "So11111111111111111111111111111111111111112",
+        "outputMint": "9QdxtSg9wd3HFMmyvaxM2t1jJ7bEW7tVxnPVhnhBpump",
+        "inAmount": "690560000",
+        "outAmount": "581022076827994"
+      }
+    }
+  ],
+  "feeMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "feeBps": 10,
+  "platformFee": {
+    "feeBps": 10,
+    "feeMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+  },
+  "signatureFeeLamports": 0,
+  "signatureFeePayer": null,
+  "prioritizationFeeLamports": 0,
+  "prioritizationFeePayer": null,
+  "rentFeeLamports": 0,
+  "rentFeePayer": null,
+  "transaction": null,
+  "gasless": false,
+  "jitOptimized": false,
+  "taker": null,
+  "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "outputMint": "9QdxtSg9wd3HFMmyvaxM2t1jJ7bEW7tVxnPVhnhBpump",
+  "router": "metis",
+  "guaranteedPrice": false,
+  "requestId": "01a236ce-367c-71a8-a56a-15d4bb120a92",
+  "inUsdValue": 49.9743259567323,
+  "outUsdValue": 27.626545389171493,
+  "swapUsdValue": 49.9743259567323,
+  "priceImpact": -44.71852324113282,
+  "mode": "ultra",
+  "totalTime": 117,
+  "_transactionNote": "Unsigned transaction omitted from the fixture. Quote fields are unchanged."
+}
